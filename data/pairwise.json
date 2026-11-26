@@ -1,0 +1,23 @@
+[
+  {
+    "a": "gpt-6-luna",
+    "b": "gpt-6-sol",
+    "only_a": 17,
+    "only_b": 21,
+    "mcnemar_exact_p": 0.6271
+  },
+  {
+    "a": "gpt-6-luna",
+    "b": "gpt-6-astra",
+    "only_a": 17,
+    "only_b": 30,
+    "mcnemar_exact_p": 0.0789
+  },
+  {
+    "a": "gpt-6-sol",
+    "b": "gpt-6-astra",
+    "only_a": 14,
+    "only_b": 23,
+    "mcnemar_exact_p": 0.1877
+  }
+]

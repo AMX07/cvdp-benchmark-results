@@ -1,0 +1,146 @@
+{
+  "gpt-6-luna": {
+    "problems": [
+      181,
+      302
+    ],
+    "tests": [
+      220,
+      342
+    ],
+    "modes": {
+      "compiles, wrong behavior": 91,
+      "synthesis / QoR check failed": 6,
+      "does not compile": 19,
+      "hung, killed at timeout": 6
+    },
+    "difficulty": {
+      "medium": [
+        63,
+        140
+      ],
+      "easy": [
+        118,
+        162
+      ]
+    },
+    "category": {
+      "cid016": [
+        25,
+        35
+      ],
+      "cid002": [
+        48,
+        94
+      ],
+      "cid003": [
+        49,
+        78
+      ],
+      "cid004": [
+        36,
+        55
+      ],
+      "cid007": [
+        23,
+        40
+      ]
+    }
+  },
+  "gpt-6-sol": {
+    "problems": [
+      185,
+      302
+    ],
+    "tests": [
+      224,
+      342
+    ],
+    "modes": {
+      "compiles, wrong behavior": 92,
+      "synthesis / QoR check failed": 2,
+      "does not compile": 21,
+      "hung, killed at timeout": 3
+    },
+    "difficulty": {
+      "medium": [
+        70,
+        140
+      ],
+      "easy": [
+        115,
+        162
+      ]
+    },
+    "category": {
+      "cid016": [
+        25,
+        35
+      ],
+      "cid002": [
+        52,
+        94
+      ],
+      "cid003": [
+        47,
+        78
+      ],
+      "cid004": [
+        35,
+        55
+      ],
+      "cid007": [
+        26,
+        40
+      ]
+    }
+  },
+  "gpt-6-astra": {
+    "problems": [
+      194,
+      302
+    ],
+    "tests": [
+      233,
+      342
+    ],
+    "modes": {
+      "compiles, wrong behavior": 89,
+      "synthesis / QoR check failed": 3,
+      "does not compile": 14,
+      "hung, killed at timeout": 3
+    },
+    "difficulty": {
+      "easy": [
+        123,
+        162
+      ],
+      "medium": [
+        71,
+        140
+      ]
+    },
+    "category": {
+      "cid002": [
+        51,
+        94
+      ],
+      "cid016": [
+        26,
+        35
+      ],
+      "cid003": [
+        50,
+        78
+      ],
+      "cid004": [
+        38,
+        55
+      ],
+      "cid007": [
+        29,
+        40
+      ]
+    }
+  }
+}

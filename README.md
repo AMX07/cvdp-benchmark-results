@@ -10,6 +10,8 @@ Single-run evaluation of **GPT-6 Luna, Sol, and Astra** on CVDP v1.1.0's 302 non
 
 Astra solved 13 more problems than Luna (+4.3 percentage points) and 9 more than Sol (+3.0 points). **None of the three pairwise differences is statistically significant at p < 0.05** in an exact paired McNemar test. These single-run results do not establish a reliable ranking.
 
+Published references on the same subset: **GPT-5.6 Sol 64.90%** and **Claude Fable 5 63.25%**. See [published model comparisons](COMPARISONS.md) for sources, additional models, and newer results on a different CVDP evaluation.
+
 ## Where the gains came from
 
 | Problem category | Luna | Sol | Astra |
